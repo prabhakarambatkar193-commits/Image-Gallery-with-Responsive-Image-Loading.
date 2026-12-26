@@ -1,0 +1,23 @@
+# Project Assets
+
+This folder contains additional resources used by the Responsive Image Gallery.
+
+## Image Resources
+
+The gallery uses three image resolutions:
+
+- Small: Mobile devices
+- Medium: Tablet devices
+- Large: Desktop devices
+
+## Image Format
+
+All gallery images use JPG format.
+
+## Image Optimization
+
+Images are resized to improve loading speed and performance.
+
+## Usage
+
+Images are stored separately in the main images folder.
