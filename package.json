@@ -1,0 +1,21 @@
+```json
+{
+    "name": "responsive-image-gallery",
+    "version": "1.0.0",
+    "description": "A responsive image gallery with multiple image resolutions and lazy loading.",
+    "main": "index.html",
+    "scripts": {
+        "start": "start index.html"
+    },
+    "keywords": [
+        "responsive-gallery",
+        "html",
+        "css",
+        "javascript",
+        "lazy-loading",
+        "responsive-images"
+    ],
+    "author": "Student",
+    "license": "MIT"
+}
+```
